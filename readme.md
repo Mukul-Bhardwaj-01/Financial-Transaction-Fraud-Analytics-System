@@ -8,16 +8,16 @@ A machine learning based fraud analytics platform for detecting fraudulent finan
 
 1. Understanding the data
 2. Performing Exploratory Data Analysis (EDA)
-3. 
+3. Data Pre-processing
+4. Model training and evaluation
 
 ## Planned Features
 
-- Exploratory Data Analysis
-- Fraud detection using Logistic Regression
-- Random Forest and XGBoost models
-- Class imbalance handling using SMOTE
-- Interactive visualizations
-- Performance evaluation using ROC-AUC, Precision, Recall and F1-score
+- Exploratory Data Analysis (done)
+- Fraud detection using Logistic Regression (done)
+- Random Forest and XGBoost models (under progress)
+- Class imbalance handling using SMOTE (done)
+- Performance evaluation using ROC-AUC, Precision, Recall and F1-score (done)
 
 ## Tech Stack
 
